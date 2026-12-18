@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GIYROX</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:#090611;
+color:white;
+font-family:Arial,sans-serif;
+}
+header{
+padding:22px;
+border-bottom:1px solid #39205e;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.logo{
+color:#a855f7;
+font-size:27px;
+font-weight:900;
+letter-spacing:3px;
+}
+nav a{
+color:#ccc;
+text-decoration:none;
+margin-left:15px;
+}
+.hero{
+text-align:center;
+padding:100px 20px;
+}
+.hero h1{
+font-size:65px;
+margin:0;
+color:#a855f7;
+}
+.hero p{color:#aaa;font-size:17px}
+.btn{
+display:inline-block;
+background:#9333ea;
+color:white;
+padding:14px 28px;
+border-radius:8px;
+text-decoration:none;
+margin-top:20px;
+font-weight:bold;
+}
+.section{
+padding:45px 20px;
+text-align:center;
+}
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+.card{
+background:#160e24;
+border:1px solid #542b80;
+border-radius:12px;
+padding:25px;
+width:260px;
+}
+.card h3{color:#c084fc}
+footer{
+text-align:center;
+padding:30px;
+color:#777;
+border-top:1px solid #39205e;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">GIYROX</div>
+<nav>
+<a href="#features">Features</a>
+<a href="#about">About</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>GIYROX</h1>
+<p>Redefining your Minecraft experience.</p>
+<p>Power. Customization. Performance.</p>
+<a class="btn" href="#features">Explore GIYROX</a>
+</section>
+
+<section class="section" id="features">
+<h2>FEATURES</h2>
+<div class="cards">
+<div class="card">
+<h3>Customization</h3>
+<p>Make your experience yours.</p>
+</div>
+<div class="card">
+<h3>Performance</h3>
+<p>A clean and lightweight interface.</p>
+</div>
+<div class="card">
+<h3>Utility</h3>
+<p>Useful tools for your Minecraft adventures.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="about">
+<h2>ABOUT GIYROX</h2>
+<p>A new Minecraft Bedrock utility project.</p>
+</section>
+
+<footer>
+© 2026 GIYROX. All rights reserved.
+</footer>
+
+</body>
+</html>
