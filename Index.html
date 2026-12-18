@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GIYROX | Minecraft</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #08060e;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #251638;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 900;
+    color: #a855f7;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: #ccc;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #c084fc;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    background:
+    radial-gradient(ellipse at center,
+    #30104e 0%, #10091b 45%, #08060e 75%);
+}
+
+.tag {
+    color: #c084fc;
+    border: 1px solid #7134a1;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 12vw, 100px);
+    font-weight: 900;
+    letter-spacing: 8px;
+    color: white;
+    text-shadow: 0 0 35px #9333ea;
+}
+
+.hero p {
+    color: #aaa;
+    margin-top: 20px;
+    max-width: 500px;
+    line-height: 1.7;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 35px;
+    background: #9333ea;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #a855f7;
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px #9333ea;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #130d1d;
+    border: 1px solid #39204e;
+    padding: 30px 20px;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #a855f7;
+    box-shadow: 0 0 20px #641b9633;
+}
+
+.card h3 {
+    color: #c084fc;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #999;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: #666;
+    border-top: 1px solid #251638;
+    font-size: 13px;
+}
+
+@media(max-width: 500px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">GIYROX</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+    <div class="tag">MINECRAFT BEDROCK EDITION</div>
+
+    <h1>GIYROX</h1>
+
+    <p>
+        A new generation of Minecraft utility tools.
+        Built for customization, performance and style.
+    </p>
+
+    <a href="#features" class="button">EXPLORE GIYROX</a>
+</div>
+
+<section id="features">
+    <h2>FEATURES</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Customization</h3>
+            <p>Personalize your Minecraft experience.</p>
+        </div>
+
+        <div class="card">
+            <h3>Performance</h3>
+            <p>A clean and lightweight experience.</p>
+        </div>
+
+        <div class="card">
+            <h3>Visuals</h3>
+            <p>Customize your interface and visuals.</p>
+        </div>
+
+        <div class="card">
+            <h3>Compatibility</h3>
+            <p>Designed with Minecraft Bedrock in mind.</p>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>ABOUT GIYROX</h2>
+    <p style="color:#999;line-height:1.8;">
+        GIYROX is a Minecraft-focused project.
+        More features and updates are coming.
+    </p>
+</section>
+</main>
+
+<footer>
+    © 2026 GIYROX. All rights reserved.
+</footer>
+
+</body>
+</html>
